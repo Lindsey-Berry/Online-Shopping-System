@@ -22,7 +22,7 @@ The application features a graphical user interface built using the native Windo
 ## Technologies and Technical Skills
 
 - C++
-- Windows API (Win32)
+- GUI programming with Windows API (Win32)
 - Object-Oriented Programming (OOP)
 - Standard Template Library (STL)
 - Smart pointers and memory management
